@@ -1,0 +1,21 @@
+{
+  "method": "M4_DeBERTa_v3_Small",
+  "model": "microsoft/deberta-v3-small",
+  "n_train": 4907,
+  "n_val": 545,
+  "n_test": 500,
+  "accuracy": 0.838,
+  "macro_f1": 0.701501,
+  "train_time_s": 5684.5509,
+  "inference_total_s": 163.047,
+  "inference_latency_ms_per_sample": 326.094,
+  "labels": [
+    "ABBR",
+    "DESC",
+    "ENTY",
+    "HUM",
+    "LOC",
+    "NUM"
+  ],
+  "predictions_file": "m4_deberta_v3_small_predictions.csv"
+}

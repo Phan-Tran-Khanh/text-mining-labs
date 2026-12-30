@@ -1,0 +1,27 @@
+{
+  "method": "M2_Local_LLM_API",
+  "model": "qwen3.5-4b",
+  "base_url": "https://vllm.leminhhoang.id.vn/v1",
+  "structured_output": true,
+  "temperature": 0.0,
+  "n_train": 0,
+  "n_val": 0,
+  "n_test": 500,
+  "accuracy": 0.786,
+  "macro_f1": 0.877426,
+  "train_time_s": 7.4043,
+  "inference_total_s": 6288.0948,
+  "inference_latency_ms_per_sample": 12576.1897,
+  "parse_failures": 78,
+  "total_prompt_tokens": 74619,
+  "total_completion_tokens": 664039,
+  "labels": [
+    "ABBR",
+    "DESC",
+    "ENTY",
+    "HUM",
+    "LOC",
+    "NUM"
+  ],
+  "predictions_file": "m2_local_llm_api_predictions.csv"
+}

@@ -1,0 +1,14 @@
+{
+  "base_model": "/content/deberta-v3",
+  "model_path": "/content/deberta-v3",
+  "n_train": 4907,
+  "n_val": 545,
+  "epochs": 100,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "max_length": 128,
+  "seed": 42,
+  "train_time_s": 5684.5509,
+  "val_accuracy": 0.790826,
+  "val_macro_f1": 0.713864
+}

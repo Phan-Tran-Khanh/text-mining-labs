@@ -71,3 +71,63 @@ lab_1/
 ├── requirements.txt
 └── REPORT.md                   # Report and final analysis of 4 methods
 ```
+
+### 4. Standardized Output Contract (`results/`)
+
+To guarantee fair, reproducible comparison in `src/evaluate.py`, every method script must write two artifacts into `lab_1/results/` using the naming pattern `<method_id>_predictions.csv` and `<method_id>_meta.json`:
+
+* **Standard `<method_id>` prefixes:**
+  * `m1_traditional_ml`
+  * `m2_local_llm_api`
+  * `m3_gliclass_zeroshot`
+  * `m4_deberta_v3_small`
+
+#### A. Per-Sample Predictions (`<method_id>_predictions.csv`)
+
+Required columns (1 row per `test.parquet` sample, `500` rows in original order):
+
+| Column | Type | Description |
+| :--- | :--- | :--- |
+| `sample_id` | `int` | 0-based index matching `data/test.parquet` |
+| `text` | `str` | Original question text |
+| `y_true_id` | `int` | Ground-truth integer label ID (`0..5` per `data/metadata.json`) |
+| `y_true` | `str` | Ground-truth coarse label (`ABBR`, `DESC`, `ENTY`, `HUM`, `LOC`, `NUM`) |
+| `y_pred_id` | `int` | Predicted integer label ID (`-1` if invalid/unparseable) |
+| `y_pred` | `str` | Predicted coarse label (`INVALID` if unparseable) |
+| `is_correct` | `bool` | `y_true_id == y_pred_id` |
+
+Optional method-specific diagnostic columns (recommended for deeper error analysis):
+* **M1 / M3 / M4:** `prob_<LABEL>` or `score_<LABEL>` for each of the 6 classes (enables calibration, ROC/PR curves, and confidence-based error analysis).
+* **M2 (LLM API):** `raw_output` (`str`), `parse_failed` (`bool`), `latency_ms` (`float`).
+
+#### B. Run Metadata (`<method_id>_meta.json`)
+
+Required keys:
+
+```json
+{
+  "method": "M2_Local_LLM_API",
+  "model": "qwen2.5:1.5b",
+  "n_train": 0,
+  "n_val": 0,
+  "n_test": 500,
+  "accuracy": 0.0,
+  "macro_f1": 0.0,
+  "train_time_s": 0.0,
+  "inference_total_s": 0.0,
+  "inference_latency_ms_per_sample": 0.0,
+  "labels": ["ABBR", "DESC", "ENTY", "HUM", "LOC", "NUM"],
+  "predictions_file": "m2_local_llm_api_predictions.csv"
+}
+```
+
+### Running Scripts
+
+```sh
+python lab_1/src/m1_traditional_ml.py
+python lab_1/src/m2_local_llm_api.py --base-url https://vllm.leminhhoang.id.vn/v1 --api-key \[REDACTED\] --model qwen3.5-4b
+python lab_1/src/m3_open_models.py --device cpu --batch-size 8
+python lab_1/src/m4_bert.py finetune --cpu --batch-size 32 --epochs 2 # Skip if running lab_1\notebooks\m4_bert.ipynb on Colab
+python lab_1/src/m4_bert.py inference --cpu
+python lab_1/src/evaluation.py
+```

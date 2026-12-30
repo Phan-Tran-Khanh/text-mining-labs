@@ -1,0 +1,501 @@
+sample_id,text,y_true_id,y_true,y_pred_id,y_pred,is_correct,score_ABBR,score_DESC,score_ENTY,score_HUM,score_LOC,score_NUM
+0,How far is it from Denver to Aspen ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.963959,0.0
+1,"What county is Modesto , California in ?",4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.71335,0.0
+2,Who was Galileo ?,3,HUM,0,ABBR,False,0.354964,0.0,0.0,0.0,0.0,0.0
+3,What is an atom ?,1,DESC,1,DESC,True,0.0,0.924872,0.0,0.0,0.0,0.0
+4,When did Hawaii become a state ?,5,NUM,2,ENTY,False,0.0,0.0,0.571666,0.0,0.0,0.0
+5,How tall is the Sears Building ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.816846
+6,George Bush purchased a small interest in which baseball team ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.586351,0.0
+7,What is Australia 's national flower ?,2,ENTY,0,ABBR,False,0.690506,0.0,0.0,0.0,0.0,0.0
+8,Why does the moon turn orange ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.413651,0.0
+9,What is autism ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.951837,0.0,0.0
+10,What city had a world fair in 1900 ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.461762,0.0
+11,What person 's head is on a dime ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.6069,0.0,0.0
+12,What is the average weight of a Yellow Labrador ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.769823
+13,Who was the first man to fly across the Pacific Ocean ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.605208,0.0
+14,When did Idaho become a state ?,5,NUM,2,ENTY,False,0.0,0.0,0.66629,0.0,0.0,0.0
+15,What is the life expectancy for crickets ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.487098
+16,What metal has the highest melting point ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.581232
+17,Who developed the vaccination against polio ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.960173,0.0,0.0
+18,What is epilepsy ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.698093,0.0,0.0
+19,What year did the Titanic sink ?,5,NUM,0,ABBR,False,0.904934,0.0,0.0,0.0,0.0,0.0
+20,Who was the first American to walk in space ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.742931,0.0
+21,What is a biosphere ?,1,DESC,1,DESC,True,0.0,0.599527,0.0,0.0,0.0,0.0
+22,What river in the US is known as the Big Muddy ?,4,LOC,0,ABBR,False,0.736667,0.0,0.0,0.0,0.0,0.0
+23,What is bipolar disorder ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.434925,0.0,0.0
+24,What is cholesterol ?,1,DESC,1,DESC,True,0.0,0.508581,0.0,0.0,0.0,0.0
+25,Who developed the Macintosh computer ?,3,HUM,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.523513
+26,What is caffeine ?,1,DESC,1,DESC,True,0.0,0.572144,0.0,0.0,0.0,0.0
+27,What imaginary line is halfway between the North and South Poles ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.573831,0.0
+28,Where is John Wayne airport ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.977606,0.0
+29,What hemisphere is the Philippines in ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.908665,0.0
+30,What is the average speed of the horses at the Kentucky Derby ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.958382
+31,Where are the Rocky Mountains ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.986114,0.0
+32,What are invertebrates ?,1,DESC,1,DESC,True,0.0,0.71319,0.0,0.0,0.0,0.0
+33,What is the temperature at the center of the earth ?,5,NUM,1,DESC,False,0.0,0.407945,0.0,0.0,0.0,0.0
+34,When did John F. Kennedy get elected as President ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.514263,0.0
+35,How old was Elvis Presley when he died ?,5,NUM,0,ABBR,False,0.317285,0.0,0.0,0.0,0.0,0.0
+36,Where is the Orinoco River ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.977199,0.0
+37,How far is the service line from the net in tennis ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.702892
+38,How much fiber should you have per day ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.988488
+39,How many Great Lakes are there ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.825241,0.0
+40,Material called linen is made from what plant ?,2,ENTY,0,ABBR,False,0.940956,0.0,0.0,0.0,0.0,0.0
+41,What is Teflon ?,1,DESC,1,DESC,True,0.0,0.471835,0.0,0.0,0.0,0.0
+42,What is amitriptyline ?,1,DESC,2,ENTY,False,0.0,0.0,0.444333,0.0,0.0,0.0
+43,What is a shaman ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.60409,0.0,0.0
+44,What is the proper name for a female walrus ?,2,ENTY,2,ENTY,True,0.0,0.0,0.457924,0.0,0.0,0.0
+45,What is a group of turkeys called ?,2,ENTY,0,ABBR,False,0.38586,0.0,0.0,0.0,0.0,0.0
+46,How long did Rip Van Winkle sleep ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.644233,0.0
+47,What are triglycerides ?,1,DESC,1,DESC,True,0.0,0.70485,0.0,0.0,0.0,0.0
+48,How many liters in a gallon ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.943113
+49,What is the name of the chocolate company in San Francisco ?,3,HUM,0,ABBR,False,0.804692,0.0,0.0,0.0,0.0,0.0
+50,What are amphibians ?,1,DESC,1,DESC,True,0.0,0.692977,0.0,0.0,0.0,0.0
+51,Who discovered x-rays ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.803987,0.0
+52,Which comedian 's signature line is `` Can we talk '' ?,3,HUM,2,ENTY,False,0.0,0.0,0.356673,0.0,0.0,0.0
+53,What is fibromyalgia ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.588929,0.0,0.0
+54,What is done with worn or outdated flags ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.944212,0.0
+55,What does cc in engines mean ?,1,DESC,0,ABBR,False,0.952855,0.0,0.0,0.0,0.0,0.0
+56,When did Elvis Presley die ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.422771,0.0
+57,What is the capital of Yugoslavia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.37074,0.0
+58,Where is Milan ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.928159,0.0
+59,What is the speed hummingbirds fly ?,5,NUM,1,DESC,False,0.0,0.71135,0.0,0.0,0.0,0.0
+60,What is the oldest city in the United States ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.546804,0.0
+61,What was W.C. Fields ' real name ?,3,HUM,0,ABBR,False,0.805788,0.0,0.0,0.0,0.0,0.0
+62,"What river flows between Fargo , North Dakota and Moorhead , Minnesota ?",4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.78071,0.0
+63,What do bats eat ?,2,ENTY,2,ENTY,True,0.0,0.0,0.476025,0.0,0.0,0.0
+64,What state did the Battle of Bighorn take place in ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.907257,0.0
+65,Who was Abraham Lincoln ?,3,HUM,0,ABBR,False,0.527151,0.0,0.0,0.0,0.0,0.0
+66,What do you call a newborn kangaroo ?,2,ENTY,0,ABBR,False,0.552388,0.0,0.0,0.0,0.0,0.0
+67,What are spider veins ?,1,DESC,1,DESC,True,0.0,0.600187,0.0,0.0,0.0,0.0
+68,What day and month did John Lennon die ?,5,NUM,0,ABBR,False,0.94507,0.0,0.0,0.0,0.0,0.0
+69,What strait separates North America from Asia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.892055,0.0
+70,What is the population of Seattle ?,5,NUM,2,ENTY,False,0.0,0.0,0.321849,0.0,0.0,0.0
+71,How much was a ticket for the Titanic ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.990798
+72,What is the largest city in the world ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.346767,0.0
+73,What American composer wrote the music for `` West Side Story '' ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.394758,0.0
+74,Where is the Mall of the America ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.860121,0.0
+75,What is the pH scale ?,1,DESC,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.599352
+76,What type of currency is used in Australia ?,2,ENTY,0,ABBR,False,0.407781,0.0,0.0,0.0,0.0,0.0
+77,"How tall is the Gateway Arch in St. Louis , MO ?",5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.472201,0.0
+78,How much does the human adult female brain weigh ?,5,NUM,3,HUM,False,0.0,0.0,0.0,0.580053,0.0,0.0
+79,Who was the first governor of Alaska ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.757809,0.0
+80,What is a prism ?,1,DESC,1,DESC,True,0.0,0.83992,0.0,0.0,0.0,0.0
+81,When was the first liver transplant ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.335553,0.0
+82,Who was elected president of South Africa in 1994 ?,3,HUM,2,ENTY,False,0.0,0.0,0.541987,0.0,0.0,0.0
+83,What is the population of China ?,5,NUM,2,ENTY,False,0.0,0.0,0.476821,0.0,0.0,0.0
+84,When was Rosa Parks born ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.789547,0.0
+85,Why is a ladybug helpful ?,1,DESC,2,ENTY,False,0.0,0.0,0.420404,0.0,0.0,0.0
+86,What is amoxicillin ?,1,DESC,0,ABBR,False,0.491888,0.0,0.0,0.0,0.0,0.0
+87,Who was the first female United States Representative ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.32709,0.0
+88,What are xerophytes ?,1,DESC,1,DESC,True,0.0,0.516213,0.0,0.0,0.0,0.0
+89,What country did Ponce de Leon come from ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.639557,0.0
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,2,ENTY,0,ABBR,False,0.688443,0.0,0.0,0.0,0.0,0.0
+91,What is desktop publishing ?,1,DESC,1,DESC,True,0.0,0.427806,0.0,0.0,0.0,0.0
+92,What is the temperature of the sun 's surface ?,5,NUM,1,DESC,False,0.0,0.578288,0.0,0.0,0.0,0.0
+93,What year did Canada join the United Nations ?,5,NUM,0,ABBR,False,0.555045,0.0,0.0,0.0,0.0,0.0
+94,What is the oldest university in the US ?,3,HUM,0,ABBR,False,0.454374,0.0,0.0,0.0,0.0,0.0
+95,Where is Prince Edward Island ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.974704,0.0
+96,"Mercury , what year was it discovered ?",5,NUM,0,ABBR,False,0.47393,0.0,0.0,0.0,0.0,0.0
+97,What is cryogenics ?,1,DESC,1,DESC,True,0.0,0.882173,0.0,0.0,0.0,0.0
+98,What are coral reefs ?,1,DESC,1,DESC,True,0.0,0.54617,0.0,0.0,0.0,0.0
+99,What is the longest major league baseball-winning streak ?,2,ENTY,0,ABBR,False,0.511985,0.0,0.0,0.0,0.0,0.0
+100,What is neurology ?,1,DESC,1,DESC,True,0.0,0.541413,0.0,0.0,0.0,0.0
+101,Who invented the calculator ?,3,HUM,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.858134
+102,How do you measure earthquakes ?,1,DESC,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.557407
+103,Who is Duke Ellington ?,3,HUM,2,ENTY,False,0.0,0.0,0.395569,0.0,0.0,0.0
+104,"What county is Phoenix , AZ in ?",4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.761893,0.0
+105,What is a micron ?,1,DESC,1,DESC,True,0.0,0.597081,0.0,0.0,0.0,0.0
+106,"The sun 's core , what is the temperature ?",5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.488027
+107,What is the Ohio state bird ?,2,ENTY,0,ABBR,False,0.784482,0.0,0.0,0.0,0.0,0.0
+108,When were William Shakespeare 's twins born ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.907121,0.0
+109,What is the highest dam in the U.S. ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.470782,0.0
+110,What color is a poison arrow frog ?,2,ENTY,2,ENTY,True,0.0,0.0,0.406348,0.0,0.0,0.0
+111,What is acupuncture ?,1,DESC,0,ABBR,False,0.398149,0.0,0.0,0.0,0.0,0.0
+112,What is the length of the coastline of the state of Alaska ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.39174
+113,What is the name of Neil Armstrong 's wife ?,3,HUM,0,ABBR,False,0.942095,0.0,0.0,0.0,0.0,0.0
+114,What is Hawaii 's state flower ?,2,ENTY,0,ABBR,False,0.547243,0.0,0.0,0.0,0.0,0.0
+115,Who won Ms. American in 1989 ?,3,HUM,0,ABBR,False,0.485715,0.0,0.0,0.0,0.0,0.0
+116,When did the Hindenberg crash ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.840566,0.0
+117,What mineral helps prevent osteoporosis ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.364893,0.0
+118,What was the last year that the Chicago Cubs won the World Series ?,5,NUM,0,ABBR,False,0.856367,0.0,0.0,0.0,0.0,0.0
+119,Where is Perth ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.9622,0.0
+120,What year did WWII begin ?,5,NUM,0,ABBR,False,0.960655,0.0,0.0,0.0,0.0,0.0
+121,What is the diameter of a golf ball ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.576408
+122,What is an eclipse ?,1,DESC,1,DESC,True,0.0,0.569105,0.0,0.0,0.0,0.0
+123,Who discovered America ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.764111,0.0
+124,What is the earth 's diameter ?,5,NUM,1,DESC,False,0.0,0.5899,0.0,0.0,0.0,0.0
+125,Which president was unmarried ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.33445,0.0
+126,How wide is the Milky Way galaxy ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.453002,0.0
+127,During which season do most thunderstorms occur ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.817396,0.0
+128,What is Wimbledon ?,1,DESC,0,ABBR,False,0.740379,0.0,0.0,0.0,0.0,0.0
+129,What is the gestation period for a cat ?,5,NUM,1,DESC,False,0.0,0.382762,0.0,0.0,0.0,0.0
+130,How far is a nautical mile ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.76826
+131,Who was the abolitionist who led the raid on Harper 's Ferry in 1859 ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.345562,0.0
+132,What does target heart rate mean ?,1,DESC,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.654637
+133,What was the first satellite to go into space ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.570895,0.0
+134,What is foreclosure ?,1,DESC,1,DESC,True,0.0,0.568294,0.0,0.0,0.0,0.0
+135,What is the major fault line near Kentucky ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.849491,0.0
+136,Where is the Holland Tunnel ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.97905,0.0
+137,Who wrote the hymn `` Amazing Grace '' ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.590329,0.0,0.0
+138,What position did Willie Davis play in baseball ?,3,HUM,0,ABBR,False,0.86453,0.0,0.0,0.0,0.0,0.0
+139,What are platelets ?,1,DESC,1,DESC,True,0.0,0.653358,0.0,0.0,0.0,0.0
+140,What is severance pay ?,1,DESC,0,ABBR,False,0.570922,0.0,0.0,0.0,0.0,0.0
+141,What is the name of Roy Roger 's dog ?,2,ENTY,0,ABBR,False,0.729303,0.0,0.0,0.0,0.0,0.0
+142,Where are the National Archives ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.897337,0.0
+143,What is a baby turkey called ?,2,ENTY,0,ABBR,False,0.755856,0.0,0.0,0.0,0.0,0.0
+144,What is poliomyelitis ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.522273,0.0,0.0
+145,What is the longest bone in the human body ?,2,ENTY,3,HUM,False,0.0,0.0,0.0,0.653496,0.0,0.0
+146,Who is a German philosopher ?,3,HUM,1,DESC,False,0.0,0.377432,0.0,0.0,0.0,0.0
+147,What were Christopher Columbus ' three ships ?,2,ENTY,0,ABBR,False,0.462157,0.0,0.0,0.0,0.0,0.0
+148,What does Phi Beta Kappa mean ?,1,DESC,0,ABBR,False,0.836418,0.0,0.0,0.0,0.0,0.0
+149,What is nicotine ?,1,DESC,1,DESC,True,0.0,0.651202,0.0,0.0,0.0,0.0
+150,What is another name for vitamin B1 ?,2,ENTY,0,ABBR,False,0.965921,0.0,0.0,0.0,0.0,0.0
+151,Who discovered radium ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.604956,0.0
+152,What are sunspots ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.836018,0.0
+153,When was Algeria colonized ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.916242,0.0
+154,What baseball team was the first to make numbers part of their uniform ?,3,HUM,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.680833
+155,What continent is Egypt on ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.872622,0.0
+156,What is the capital of Mongolia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.564066,0.0
+157,What is nanotechnology ?,1,DESC,1,DESC,True,0.0,0.815459,0.0,0.0,0.0,0.0
+158,In the late 1700 's British convicts were used to populate which colony ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.739418,0.0
+159,What state is the geographic center of the lower 48 states ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.679248,0.0
+160,What is an obtuse angle ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.491929,0.0
+161,What are polymers ?,1,DESC,1,DESC,True,0.0,0.843829,0.0,0.0,0.0,0.0
+162,When is hurricane season in the Caribbean ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.777383,0.0
+163,Where is the volcano Mauna Loa ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.94193,0.0
+164,What is another astronomic term for the Northern Lights ?,2,ENTY,0,ABBR,False,0.881707,0.0,0.0,0.0,0.0,0.0
+165,What peninsula is Spain part of ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.461886,0.0
+166,When was Lyndon B. Johnson born ?,5,NUM,0,ABBR,False,0.656154,0.0,0.0,0.0,0.0,0.0
+167,What is acetaminophen ?,1,DESC,0,ABBR,False,0.6861,0.0,0.0,0.0,0.0,0.0
+168,What state has the least amount of rain per year ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.877258,0.0
+169,Who founded American Red Cross ?,3,HUM,0,ABBR,False,0.344918,0.0,0.0,0.0,0.0,0.0
+170,What year did the Milwaukee Braves become the Atlanta Braves ?,5,NUM,0,ABBR,False,0.859239,0.0,0.0,0.0,0.0,0.0
+171,How fast is alcohol absorbed ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.663151
+172,When is the summer solstice ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.664871,0.0
+173,What is supernova ?,1,DESC,1,DESC,True,0.0,0.294788,0.0,0.0,0.0,0.0
+174,Where is the Shawnee National Forest ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.982317,0.0
+175,What U.S. state 's motto is `` Live free or Die '' ?,4,LOC,0,ABBR,False,0.879464,0.0,0.0,0.0,0.0,0.0
+176,Where is the Lourve ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.90124,0.0
+177,When was the first stamp issued ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.353631,0.0
+178,What primary colors do you mix to make orange ?,2,ENTY,0,ABBR,False,0.413049,0.0,0.0,0.0,0.0,0.0
+179,How far is Pluto from the sun ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.492387,0.0
+180,What body of water are the Canary Islands in ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.927099,0.0
+181,What is neuropathy ?,1,DESC,0,ABBR,False,0.457052,0.0,0.0,0.0,0.0,0.0
+182,Where is the Euphrates River ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.968079,0.0
+183,What is cryptography ?,1,DESC,1,DESC,True,0.0,0.819645,0.0,0.0,0.0,0.0
+184,What is natural gas composed of ?,2,ENTY,2,ENTY,True,0.0,0.0,0.528066,0.0,0.0,0.0
+185,Who is the Prime Minister of Canada ?,3,HUM,2,ENTY,False,0.0,0.0,0.477915,0.0,0.0,0.0
+186,What French ruler was defeated at the battle of Waterloo ?,3,HUM,0,ABBR,False,0.58314,0.0,0.0,0.0,0.0,0.0
+187,What is leukemia ?,1,DESC,0,ABBR,False,0.373373,0.0,0.0,0.0,0.0,0.0
+188,Where did Howard Hughes die ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.916984,0.0
+189,What is the birthstone for June ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.660055
+190,What is the sales tax in Minnesota ?,2,ENTY,0,ABBR,False,0.545055,0.0,0.0,0.0,0.0,0.0
+191,What is the distance in miles from the earth to the sun ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.537044
+192,What is the average life span for a chicken ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.78865
+193,When was the first Wal-Mart store opened ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.416116,0.0
+194,What is relative humidity ?,1,DESC,1,DESC,True,0.0,0.715966,0.0,0.0,0.0,0.0
+195,What city has the zip code of 35824 ?,4,LOC,0,ABBR,False,0.506902,0.0,0.0,0.0,0.0,0.0
+196,What currency is used in Algeria ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.567189
+197,Who invented the hula hoop ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.547146,0.0
+198,What was the most popular toy in 1957 ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.526927,0.0
+199,What is pastrami made of ?,2,ENTY,2,ENTY,True,0.0,0.0,0.379234,0.0,0.0,0.0
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,2,ENTY,0,ABBR,False,0.954906,0.0,0.0,0.0,0.0,0.0
+201,What city 's newspaper is called `` The Enquirer '' ?,4,LOC,0,ABBR,False,0.815635,0.0,0.0,0.0,0.0,0.0
+202,Who invented the slinky ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.376588,0.0,0.0
+203,What are the animals that don 't have backbones called ?,2,ENTY,0,ABBR,False,0.751752,0.0,0.0,0.0,0.0,0.0
+204,What is the melting point of copper ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.65143
+205,Where is the volcano Olympus Mons located ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.980628,0.0
+206,Who was the 23rd president of the United States ?,3,HUM,0,ABBR,False,0.917897,0.0,0.0,0.0,0.0,0.0
+207,What is the average body temperature ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.618235
+208,What does a defibrillator do ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.520091,0.0
+209,What is the effect of acid rain ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.332525,0.0
+210,What year did the United States abolish the draft ?,5,NUM,0,ABBR,False,0.97668,0.0,0.0,0.0,0.0,0.0
+211,How fast is the speed of light ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.83657
+212,What province is Montreal in ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.415461,0.0
+213,What New York City structure is also known as the Twin Towers ?,4,LOC,0,ABBR,False,0.794262,0.0,0.0,0.0,0.0,0.0
+214,What is fungus ?,1,DESC,1,DESC,True,0.0,0.771286,0.0,0.0,0.0,0.0
+215,What is the most frequently spoken language in the Netherlands ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.364678,0.0
+216,What is sodium chloride ?,1,DESC,1,DESC,True,0.0,0.751224,0.0,0.0,0.0,0.0
+217,What are the spots on dominoes called ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.706368,0.0
+218,How many pounds in a ton ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.900947
+219,What is influenza ?,1,DESC,1,DESC,True,0.0,0.378037,0.0,0.0,0.0,0.0
+220,What is ozone depletion ?,1,DESC,1,DESC,True,0.0,0.381693,0.0,0.0,0.0,0.0
+221,What year was the Mona Lisa painted ?,5,NUM,0,ABBR,False,0.60251,0.0,0.0,0.0,0.0,0.0
+222,What does `` Sitting Shiva '' mean ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.722703,0.0,0.0
+223,"What is the electrical output in Madrid , Spain ?",2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.510976
+224,Which mountain range in North America stretches from Maine to Georgia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.918458,0.0
+225,What is plastic made of ?,2,ENTY,0,ABBR,False,0.467867,0.0,0.0,0.0,0.0,0.0
+226,What is the population of Nigeria ?,5,NUM,2,ENTY,False,0.0,0.0,0.481115,0.0,0.0,0.0
+227,What does your spleen do ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.548803,0.0
+228,Where is the Grand Canyon ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.987918,0.0
+229,Who invented the telephone ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.451959,0.0
+230,What year did the U.S. buy Alaska ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.637771,0.0
+231,What is the name of the leader of Ireland ?,3,HUM,0,ABBR,False,0.825233,0.0,0.0,0.0,0.0,0.0
+232,What is phenylalanine ?,1,DESC,1,DESC,True,0.0,0.470315,0.0,0.0,0.0,0.0
+233,How many gallons of water are there in a cubic foot ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.915955
+234,What are the two houses of the Legislative branch ?,2,ENTY,2,ENTY,True,0.0,0.0,0.615207,0.0,0.0,0.0
+235,What is sonar ?,1,DESC,1,DESC,True,0.0,0.622706,0.0,0.0,0.0,0.0
+236,"In Poland , where do most people live ?",4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.889421,0.0
+237,What is phosphorus ?,1,DESC,1,DESC,True,0.0,0.636956,0.0,0.0,0.0,0.0
+238,What is the location of the Sea of Tranquility ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.839561,0.0
+239,How fast is sound ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.346372
+240,What French province is cognac produced in ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.463904,0.0
+241,What is Valentine 's Day ?,1,DESC,0,ABBR,False,0.575872,0.0,0.0,0.0,0.0,0.0
+242,What causes gray hair ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.511724,0.0,0.0
+243,What is hypertension ?,1,DESC,0,ABBR,False,0.496619,0.0,0.0,0.0,0.0,0.0
+244,What is bandwidth ?,1,DESC,1,DESC,True,0.0,0.528599,0.0,0.0,0.0,0.0
+245,What is the longest suspension bridge in the U.S. ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.413205,0.0
+246,What is a parasite ?,1,DESC,2,ENTY,False,0.0,0.0,0.473142,0.0,0.0,0.0
+247,What is home equity ?,1,DESC,1,DESC,True,0.0,0.326096,0.0,0.0,0.0,0.0
+248,What do meteorologists do ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.524667,0.0
+249,What is the criterion for being legally blind ?,2,ENTY,3,HUM,False,0.0,0.0,0.0,0.913867,0.0,0.0
+250,Who is the tallest man in the world ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.891556,0.0,0.0
+251,What are the twin cities ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.700463,0.0
+252,What did Edward Binney and Howard Smith invent in 1903 ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.471866,0.0
+253,What is the statue of liberty made of ?,2,ENTY,2,ENTY,True,0.0,0.0,0.657233,0.0,0.0,0.0
+254,What is pilates ?,1,DESC,0,ABBR,False,0.719648,0.0,0.0,0.0,0.0,0.0
+255,What planet is known as the `` red '' planet ?,4,LOC,0,ABBR,False,0.355406,0.0,0.0,0.0,0.0,0.0
+256,What is the depth of the Nile river ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.639976
+257,What is the colorful Korean traditional dress called ?,2,ENTY,0,ABBR,False,0.638274,0.0,0.0,0.0,0.0,0.0
+258,What is Mardi Gras ?,1,DESC,0,ABBR,False,0.686999,0.0,0.0,0.0,0.0,0.0
+259,Mexican pesos are worth what in U.S. dollars ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.969746
+260,Who was the first African American to play for the Brooklyn Dodgers ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.452594,0.0,0.0
+261,Who was the first Prime Minister of Canada ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.353857,0.0
+262,How many Admirals are there in the U.S. Navy ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.392302
+263,What instrument did Glenn Miller play ?,2,ENTY,0,ABBR,False,0.840049,0.0,0.0,0.0,0.0,0.0
+264,How old was Joan of Arc when she died ?,5,NUM,0,ABBR,False,0.285407,0.0,0.0,0.0,0.0,0.0
+265,What does the word fortnight mean ?,1,DESC,0,ABBR,False,0.578961,0.0,0.0,0.0,0.0,0.0
+266,What is dianetics ?,1,DESC,1,DESC,True,0.0,0.636873,0.0,0.0,0.0,0.0
+267,What is the capital of Ethiopia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.409309,0.0
+268,For how long is an elephant pregnant ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.727407
+269,How did Janice Joplin die ?,1,DESC,2,ENTY,False,0.0,0.0,0.374447,0.0,0.0,0.0
+270,What is the primary language in Iceland ?,2,ENTY,2,ENTY,True,0.0,0.0,0.379834,0.0,0.0,0.0
+271,What is the difference between AM radio stations and FM radio stations ?,1,DESC,0,ABBR,False,0.772446,0.0,0.0,0.0,0.0,0.0
+272,What is osteoporosis ?,1,DESC,1,DESC,True,0.0,0.362079,0.0,0.0,0.0,0.0
+273,Who was the first woman governor in the U.S. ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.34788,0.0
+274,What is peyote ?,1,DESC,1,DESC,True,0.0,0.44554,0.0,0.0,0.0,0.0
+275,What is the esophagus used for ?,1,DESC,0,ABBR,False,0.676323,0.0,0.0,0.0,0.0,0.0
+276,What is viscosity ?,1,DESC,1,DESC,True,0.0,0.614479,0.0,0.0,0.0,0.0
+277,What year did Oklahoma become a state ?,5,NUM,0,ABBR,False,0.789112,0.0,0.0,0.0,0.0,0.0
+278,What is the abbreviation for Texas ?,0,ABBR,0,ABBR,True,0.533376,0.0,0.0,0.0,0.0,0.0
+279,What is a mirror made out of ?,2,ENTY,2,ENTY,True,0.0,0.0,0.492306,0.0,0.0,0.0
+280,Where on the body is a mortarboard worn ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.794004,0.0
+281,What was J.F.K. 's wife 's name ?,3,HUM,0,ABBR,False,0.919331,0.0,0.0,0.0,0.0,0.0
+282,What does I.V. stand for ?,0,ABBR,0,ABBR,True,0.74743,0.0,0.0,0.0,0.0,0.0
+283,What is the chunnel ?,1,DESC,2,ENTY,False,0.0,0.0,0.383628,0.0,0.0,0.0
+284,Where is Hitler buried ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.971066,0.0
+285,What are antacids ?,1,DESC,1,DESC,True,0.0,0.577479,0.0,0.0,0.0,0.0
+286,What is pulmonary fibrosis ?,1,DESC,1,DESC,True,0.0,0.504323,0.0,0.0,0.0,0.0
+287,What are Quaaludes ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.360899,0.0
+288,What is naproxen ?,1,DESC,0,ABBR,False,0.370826,0.0,0.0,0.0,0.0,0.0
+289,What is strep throat ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.430449,0.0,0.0
+290,What is the largest city in the U.S. ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.452307,0.0
+291,What is foot and mouth disease ?,2,ENTY,3,HUM,False,0.0,0.0,0.0,0.744311,0.0,0.0
+292,What is the life expectancy of a dollar bill ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.908239
+293,What do you call a professional map drawer ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.630096,0.0
+294,What are Aborigines ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.765912,0.0,0.0
+295,What is hybridization ?,1,DESC,1,DESC,True,0.0,0.61018,0.0,0.0,0.0,0.0
+296,What color is indigo ?,2,ENTY,1,DESC,False,0.0,0.336355,0.0,0.0,0.0,0.0
+297,How old do you have to be in order to rent a car in Italy ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.682604,0.0
+298,What does a barometer measure ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.749138
+299,What color is a giraffe 's tongue ?,2,ENTY,3,HUM,False,0.0,0.0,0.0,0.673785,0.0,0.0
+300,What does USPS stand for ?,0,ABBR,0,ABBR,True,0.95622,0.0,0.0,0.0,0.0,0.0
+301,What year did the NFL go on strike ?,5,NUM,0,ABBR,False,0.84978,0.0,0.0,0.0,0.0,0.0
+302,What is solar wind ?,1,DESC,1,DESC,True,0.0,0.800112,0.0,0.0,0.0,0.0
+303,What date did Neil Armstrong land on the moon ?,5,NUM,0,ABBR,False,0.808983,0.0,0.0,0.0,0.0,0.0
+304,When was Hiroshima bombed ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.82878,0.0
+305,Where is the Savannah River ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.964535,0.0
+306,Who was the first woman killed in the Vietnam War ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.670968,0.0,0.0
+307,What planet has the strongest magnetic field of all the planets ?,4,LOC,2,ENTY,False,0.0,0.0,0.387057,0.0,0.0,0.0
+308,Who is the governor of Alaska ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.490701,0.0
+309,What year did Mussolini seize power in Italy ?,5,NUM,0,ABBR,False,0.620118,0.0,0.0,0.0,0.0,0.0
+310,What is the capital of Persia ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.418441,0.0
+311,Where is the Eiffel Tower ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.973037,0.0
+312,How many hearts does an octopus have ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.770178
+313,What is pneumonia ?,1,DESC,0,ABBR,False,0.390167,0.0,0.0,0.0,0.0,0.0
+314,What is the deepest lake in the US ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.374641,0.0
+315,What is a fuel cell ?,1,DESC,1,DESC,True,0.0,0.717514,0.0,0.0,0.0,0.0
+316,Who was the first U.S. president to appear on TV ?,3,HUM,0,ABBR,False,0.353631,0.0,0.0,0.0,0.0,0.0
+317,Where is the Little League Museum ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.983308,0.0
+318,What are the two types of twins ?,2,ENTY,1,DESC,False,0.0,0.535602,0.0,0.0,0.0,0.0
+319,What is the brightest star ?,4,LOC,1,DESC,False,0.0,0.505807,0.0,0.0,0.0,0.0
+320,What is diabetes ?,1,DESC,0,ABBR,False,0.355202,0.0,0.0,0.0,0.0,0.0
+321,When was President Kennedy shot ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.88377,0.0
+322,What is TMJ ?,0,ABBR,1,DESC,False,0.0,0.701118,0.0,0.0,0.0,0.0
+323,What color is yak milk ?,2,ENTY,2,ENTY,True,0.0,0.0,0.367264,0.0,0.0,0.0
+324,What date was Dwight D. Eisenhower born ?,5,NUM,0,ABBR,False,0.960528,0.0,0.0,0.0,0.0,0.0
+325,What does the technical term ISDN mean ?,0,ABBR,0,ABBR,True,0.60242,0.0,0.0,0.0,0.0,0.0
+326,Why is the sun yellow ?,1,DESC,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.323681
+327,What is the conversion rate between dollars and pounds ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.862829
+328,When was Abraham Lincoln born ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.835339,0.0
+329,What is the Milky Way ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.438953,0.0
+330,What is mold ?,1,DESC,1,DESC,True,0.0,0.832833,0.0,0.0,0.0,0.0
+331,What year was Mozart born ?,5,NUM,0,ABBR,False,0.950218,0.0,0.0,0.0,0.0,0.0
+332,What is a group of frogs called ?,2,ENTY,2,ENTY,True,0.0,0.0,0.524083,0.0,0.0,0.0
+333,What is the name of William Penn 's ship ?,2,ENTY,0,ABBR,False,0.975993,0.0,0.0,0.0,0.0,0.0
+334,What is the melting point of gold ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.604761
+335,What is the street address of the White House ?,4,LOC,0,ABBR,False,0.713652,0.0,0.0,0.0,0.0,0.0
+336,What is semolina ?,1,DESC,1,DESC,True,0.0,0.704085,0.0,0.0,0.0,0.0
+337,What fruit is Melba sauce made from ?,2,ENTY,0,ABBR,False,0.412594,0.0,0.0,0.0,0.0,0.0
+338,What is Ursa Major ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.367901,0.0
+339,What is the percentage of water content in the human body ?,5,NUM,3,HUM,False,0.0,0.0,0.0,0.514858,0.0,0.0
+340,How much does water weigh ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.959869
+341,What was President Lyndon Johnson 's reform program called ?,2,ENTY,0,ABBR,False,0.993149,0.0,0.0,0.0,0.0,0.0
+342,"What is the murder rate in Windsor , Ontario ?",5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.453176,0.0
+343,Who is the only president to serve 2 non-consecutive terms ?,3,HUM,2,ENTY,False,0.0,0.0,0.345876,0.0,0.0,0.0
+344,What is the population of Australia ?,5,NUM,2,ENTY,False,0.0,0.0,0.380864,0.0,0.0,0.0
+345,Who painted the ceiling of the Sistine Chapel ?,3,HUM,2,ENTY,False,0.0,0.0,0.435387,0.0,0.0,0.0
+346,Name a stimulant .,2,ENTY,0,ABBR,False,0.68063,0.0,0.0,0.0,0.0,0.0
+347,What is the effect of volcanoes on the climate ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.541167,0.0
+348,What year did the Andy Griffith show begin ?,5,NUM,0,ABBR,False,0.421815,0.0,0.0,0.0,0.0,0.0
+349,What is acid rain ?,1,DESC,1,DESC,True,0.0,0.572836,0.0,0.0,0.0,0.0
+350,What is the date of Mexico 's independence ?,5,NUM,0,ABBR,False,0.634855,0.0,0.0,0.0,0.0,0.0
+351,What is the location of Lake Champlain ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.854365,0.0
+352,What is the Illinois state flower ?,2,ENTY,1,DESC,False,0.0,0.390768,0.0,0.0,0.0,0.0
+353,What is Maryland 's state bird ?,2,ENTY,0,ABBR,False,0.928581,0.0,0.0,0.0,0.0,0.0
+354,What is quicksilver ?,1,DESC,1,DESC,True,0.0,0.856716,0.0,0.0,0.0,0.0
+355,Who wrote `` The Divine Comedy '' ?,3,HUM,2,ENTY,False,0.0,0.0,0.463677,0.0,0.0,0.0
+356,What is the speed of light ?,5,NUM,1,DESC,False,0.0,0.59289,0.0,0.0,0.0,0.0
+357,What is the width of a football field ?,5,NUM,1,DESC,False,0.0,0.480453,0.0,0.0,0.0,0.0
+358,Why in tennis are zero points called love ?,1,DESC,0,ABBR,False,0.48234,0.0,0.0,0.0,0.0,0.0
+359,What kind of dog was Toto in the Wizard of Oz ?,2,ENTY,2,ENTY,True,0.0,0.0,0.654844,0.0,0.0,0.0
+360,What is a thyroid ?,1,DESC,1,DESC,True,0.0,0.359306,0.0,0.0,0.0,0.0
+361,What does ciao mean ?,1,DESC,0,ABBR,False,0.369534,0.0,0.0,0.0,0.0,0.0
+362,What is the only artery that carries blue blood from the heart to the lungs ?,2,ENTY,0,ABBR,False,0.472418,0.0,0.0,0.0,0.0,0.0
+363,How often does Old Faithful erupt at Yellowstone National Park ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.746768,0.0
+364,What is acetic acid ?,1,DESC,1,DESC,True,0.0,0.689445,0.0,0.0,0.0,0.0
+365,"What is the elevation of St. Louis , MO ?",5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.562576,0.0
+366,What color does litmus paper turn when it comes into contact with a strong acid ?,2,ENTY,1,DESC,False,0.0,0.310121,0.0,0.0,0.0,0.0
+367,What are the colors of the German flag ?,2,ENTY,1,DESC,False,0.0,0.690664,0.0,0.0,0.0,0.0
+368,What is the Moulin Rouge ?,1,DESC,2,ENTY,False,0.0,0.0,0.351491,0.0,0.0,0.0
+369,What soviet seaport is on the Black Sea ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.931065,0.0
+370,What is the atomic weight of silver ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.713545
+371,What currency do they use in Brazil ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.391183
+372,What are pathogens ?,1,DESC,1,DESC,True,0.0,0.658245,0.0,0.0,0.0,0.0
+373,What is mad cow disease ?,1,DESC,2,ENTY,False,0.0,0.0,0.374479,0.0,0.0,0.0
+374,Name a food high in zinc .,2,ENTY,2,ENTY,True,0.0,0.0,0.329064,0.0,0.0,0.0
+375,When did North Carolina enter the union ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.463059,0.0
+376,Where do apple snails live ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.951381,0.0
+377,What are ethics ?,1,DESC,1,DESC,True,0.0,0.91576,0.0,0.0,0.0,0.0
+378,What does CPR stand for ?,0,ABBR,0,ABBR,True,0.926081,0.0,0.0,0.0,0.0,0.0
+379,What is an annuity ?,1,DESC,1,DESC,True,0.0,0.474765,0.0,0.0,0.0,0.0
+380,Who killed John F. Kennedy ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.660194,0.0
+381,Who was the first vice president of the U.S. ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.530157,0.0
+382,What birthstone is turquoise ?,2,ENTY,2,ENTY,True,0.0,0.0,0.559194,0.0,0.0,0.0
+383,Who was the first US President to ride in an automobile to his inauguration ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.406789,0.0
+384,How old was the youngest president of the United States ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.30951
+385,When was Ulysses S. Grant born ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.640518,0.0
+386,What is Muscular Dystrophy ?,1,DESC,0,ABBR,False,0.497517,0.0,0.0,0.0,0.0,0.0
+387,Who lived in the Neuschwanstein castle ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.474946,0.0
+388,What is propylene glycol ?,1,DESC,0,ABBR,False,0.619596,0.0,0.0,0.0,0.0,0.0
+389,What is a panic disorder ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.428934,0.0,0.0
+390,Who invented the instant Polaroid camera ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.338972,0.0
+391,What is a carcinogen ?,1,DESC,2,ENTY,False,0.0,0.0,0.32984,0.0,0.0,0.0
+392,What is a baby lion called ?,2,ENTY,0,ABBR,False,0.60548,0.0,0.0,0.0,0.0,0.0
+393,What is the world 's population ?,5,NUM,2,ENTY,False,0.0,0.0,0.342932,0.0,0.0,0.0
+394,What is nepotism ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.460771,0.0
+395,What is die-casting ?,1,DESC,0,ABBR,False,0.791928,0.0,0.0,0.0,0.0,0.0
+396,What is myopia ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.350563,0.0
+397,What is the sales tax rate in New York ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.795675
+398,Developing nations comprise what percentage of the world 's population ?,5,NUM,0,ABBR,False,0.395204,0.0,0.0,0.0,0.0,0.0
+399,What is the fourth highest mountain in the world ?,4,LOC,1,DESC,False,0.0,0.364449,0.0,0.0,0.0,0.0
+400,What is Shakespeare 's nickname ?,3,HUM,0,ABBR,False,0.866782,0.0,0.0,0.0,0.0,0.0
+401,What is the heaviest naturally occurring element ?,2,ENTY,0,ABBR,False,0.400562,0.0,0.0,0.0,0.0,0.0
+402,When is Father 's Day ?,5,NUM,0,ABBR,False,0.340104,0.0,0.0,0.0,0.0,0.0
+403,What does the acronym NASA stand for ?,0,ABBR,0,ABBR,True,0.943225,0.0,0.0,0.0,0.0,0.0
+404,How long is the Columbia River in miles ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.778359
+405,What city 's newspaper is called `` The Star '' ?,4,LOC,0,ABBR,False,0.72878,0.0,0.0,0.0,0.0,0.0
+406,What is carbon dioxide ?,1,DESC,1,DESC,True,0.0,0.692773,0.0,0.0,0.0,0.0
+407,Where is the Mason/Dixon line ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.688144,0.0
+408,When was the Boston tea party ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.921225,0.0
+409,What is metabolism ?,1,DESC,1,DESC,True,0.0,0.800351,0.0,0.0,0.0,0.0
+410,Which U.S.A. president appeared on `` Laugh-In '' ?,3,HUM,0,ABBR,False,0.400945,0.0,0.0,0.0,0.0,0.0
+411,What are cigarettes made of ?,2,ENTY,0,ABBR,False,0.500784,0.0,0.0,0.0,0.0,0.0
+412,What is the capital of Zimbabwe ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.510489,0.0
+413,What does NASA stand for ?,0,ABBR,0,ABBR,True,0.832861,0.0,0.0,0.0,0.0,0.0
+414,What is the state flower of Michigan ?,2,ENTY,0,ABBR,False,0.48599,0.0,0.0,0.0,0.0,0.0
+415,What are semiconductors ?,1,DESC,1,DESC,True,0.0,0.76271,0.0,0.0,0.0,0.0
+416,What is nuclear power ?,1,DESC,1,DESC,True,0.0,0.639566,0.0,0.0,0.0,0.0
+417,What is a tsunami ?,1,DESC,1,DESC,True,0.0,0.413218,0.0,0.0,0.0,0.0
+418,Who is the congressman from state of Texas on the armed forces committee ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.333975,0.0
+419,Who was president in 1913 ?,3,HUM,0,ABBR,False,0.521358,0.0,0.0,0.0,0.0,0.0
+420,When was the first kidney transplant ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.361863,0.0
+421,What are Canada 's two territories ?,4,LOC,2,ENTY,False,0.0,0.0,0.454608,0.0,0.0,0.0
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,2,ENTY,0,ABBR,False,0.994664,0.0,0.0,0.0,0.0,0.0
+423,What is genocide ?,1,DESC,1,DESC,True,0.0,0.50588,0.0,0.0,0.0,0.0
+424,What continent is Argentina on ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.832368,0.0
+425,What monastery was raided by Vikings in the late eighth century ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.460149,0.0
+426,What is an earthquake ?,1,DESC,1,DESC,True,0.0,0.366416,0.0,0.0,0.0,0.0
+427,Where is the tallest roller coaster located ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.963686,0.0
+428,What are enzymes ?,1,DESC,1,DESC,True,0.0,0.81225,0.0,0.0,0.0,0.0
+429,Who discovered oxygen ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.252282,0.0
+430,What is bangers and mash ?,1,DESC,0,ABBR,False,0.309103,0.0,0.0,0.0,0.0,0.0
+431,What is the name given to the Tiger at Louisiana State University ?,2,ENTY,0,ABBR,False,0.837719,0.0,0.0,0.0,0.0,0.0
+432,Where are the British crown jewels kept ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.989003,0.0
+433,Who was the first person to reach the North Pole ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.469713,0.0
+434,What is an ulcer ?,1,DESC,0,ABBR,False,0.415311,0.0,0.0,0.0,0.0,0.0
+435,What is vertigo ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.426859,0.0
+436,What is the spirometer test ?,1,DESC,0,ABBR,False,0.406878,0.0,0.0,0.0,0.0,0.0
+437,When is the official first day of summer ?,5,NUM,0,ABBR,False,0.462858,0.0,0.0,0.0,0.0,0.0
+438,What does the abbreviation SOS mean ?,0,ABBR,0,ABBR,True,0.507618,0.0,0.0,0.0,0.0,0.0
+439,What is the smallest bird in Britain ?,2,ENTY,1,DESC,False,0.0,0.472257,0.0,0.0,0.0,0.0
+440,Who invented Trivial Pursuit ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.617499,0.0
+441,What gasses are in the troposphere ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.357209
+442,Which country has the most water pollution ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.741764,0.0
+443,What is the scientific name for elephant ?,2,ENTY,1,DESC,False,0.0,0.441573,0.0,0.0,0.0,0.0
+444,Who is the actress known for her role in the movie `` Gypsy '' ?,3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.458523,0.0
+445,What breed of hunting dog did the Beverly Hillbillies own ?,2,ENTY,0,ABBR,False,0.471886,0.0,0.0,0.0,0.0,0.0
+446,What is the rainiest place on Earth ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.683366,0.0
+447,Who was the first African American to win the Nobel Prize in literature ?,3,HUM,3,HUM,True,0.0,0.0,0.0,0.581363,0.0,0.0
+448,When is St. Patrick 's Day ?,5,NUM,0,ABBR,False,0.317904,0.0,0.0,0.0,0.0,0.0
+449,What was FDR 's dog 's name ?,2,ENTY,0,ABBR,False,0.937314,0.0,0.0,0.0,0.0,0.0
+450,What colors need to be mixed to get the color pink ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.544075,0.0
+451,What is the most popular sport in Japan ?,2,ENTY,0,ABBR,False,0.367539,0.0,0.0,0.0,0.0,0.0
+452,What is the active ingredient in baking soda ?,2,ENTY,0,ABBR,False,0.844168,0.0,0.0,0.0,0.0,0.0
+453,When was Thomas Jefferson born ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.900348,0.0
+454,How cold should a refrigerator be ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.627753
+455,When was the telephone invented ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.602026,0.0
+456,What is the most common eye color ?,2,ENTY,3,HUM,False,0.0,0.0,0.0,0.851287,0.0,0.0
+457,Where was the first golf course in the United States ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.938335,0.0
+458,What is schizophrenia ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.734352,0.0,0.0
+459,What is angiotensin ?,1,DESC,1,DESC,True,0.0,0.516331,0.0,0.0,0.0,0.0
+460,What did Jesse Jackson organize ?,3,HUM,2,ENTY,False,0.0,0.0,0.468286,0.0,0.0,0.0
+461,What is New York 's state bird ?,2,ENTY,0,ABBR,False,0.820266,0.0,0.0,0.0,0.0,0.0
+462,What is the National Park in Utah ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.866491,0.0
+463,What is Susan B. Anthony 's birthday ?,5,NUM,0,ABBR,False,0.90708,0.0,0.0,0.0,0.0,0.0
+464,In which state would you find the Catskill Mountains ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.96922,0.0
+465,What do you call a word that is spelled the same backwards and forwards ?,2,ENTY,0,ABBR,False,0.859472,0.0,0.0,0.0,0.0,0.0
+466,What are pediatricians ?,1,DESC,1,DESC,True,0.0,0.460476,0.0,0.0,0.0,0.0
+467,"What chain store is headquartered in Bentonville , Arkansas ?",3,HUM,4,LOC,False,0.0,0.0,0.0,0.0,0.795153,0.0
+468,What are solar cells ?,1,DESC,1,DESC,True,0.0,0.796509,0.0,0.0,0.0,0.0
+469,What is compounded interest ?,1,DESC,4,LOC,False,0.0,0.0,0.0,0.0,0.47957,0.0
+470,What are capers ?,1,DESC,1,DESC,True,0.0,0.58264,0.0,0.0,0.0,0.0
+471,What is an antigen ?,1,DESC,1,DESC,True,0.0,0.456912,0.0,0.0,0.0,0.0
+472,What currency does Luxembourg use ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.515538
+473,What is the population of Venezuela ?,5,NUM,2,ENTY,False,0.0,0.0,0.460233,0.0,0.0,0.0
+474,What type of polymer is used for bulletproof vests ?,2,ENTY,0,ABBR,False,0.971709,0.0,0.0,0.0,0.0,0.0
+475,What currency does Argentina use ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.658331
+476,What is a thermometer ?,1,DESC,1,DESC,True,0.0,0.561065,0.0,0.0,0.0,0.0
+477,What Canadian city has the largest population ?,4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.435465,0.0
+478,What color are crickets ?,2,ENTY,1,DESC,False,0.0,0.516209,0.0,0.0,0.0,0.0
+479,Which country gave New York the Statue of Liberty ?,4,LOC,0,ABBR,False,0.545691,0.0,0.0,0.0,0.0,0.0
+480,What was the name of the first U.S. satellite sent into space ?,2,ENTY,0,ABBR,False,0.978213,0.0,0.0,0.0,0.0,0.0
+481,What precious stone is a form of pure carbon ?,2,ENTY,1,DESC,False,0.0,0.717152,0.0,0.0,0.0,0.0
+482,What kind of gas is in a fluorescent bulb ?,2,ENTY,0,ABBR,False,0.542536,0.0,0.0,0.0,0.0,0.0
+483,What is rheumatoid arthritis ?,1,DESC,0,ABBR,False,0.526387,0.0,0.0,0.0,0.0,0.0
+484,"What river runs through Rowe , Italy ?",4,LOC,4,LOC,True,0.0,0.0,0.0,0.0,0.582606,0.0
+485,What is cerebral palsy ?,1,DESC,3,HUM,False,0.0,0.0,0.0,0.985874,0.0,0.0
+486,What city is also known as `` The Gateway to the West '' ?,4,LOC,0,ABBR,False,0.469555,0.0,0.0,0.0,0.0,0.0
+487,How far away is the moon ?,5,NUM,4,LOC,False,0.0,0.0,0.0,0.0,0.612977,0.0
+488,What is the source of natural gas ?,2,ENTY,0,ABBR,False,0.799936,0.0,0.0,0.0,0.0,0.0
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,2,ENTY,0,ABBR,False,0.803987,0.0,0.0,0.0,0.0,0.0
+490,What is pectin ?,1,DESC,1,DESC,True,0.0,0.908601,0.0,0.0,0.0,0.0
+491,What is bio-diversity ?,1,DESC,1,DESC,True,0.0,0.470353,0.0,0.0,0.0,0.0
+492,What 's the easiest way to remove wallpaper ?,2,ENTY,4,LOC,False,0.0,0.0,0.0,0.0,0.691644,0.0
+493,What year did the Titanic start on its journey ?,5,NUM,0,ABBR,False,0.847217,0.0,0.0,0.0,0.0,0.0
+494,How much of an apple is water ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.948507
+495,Who was the 22nd President of the US ?,3,HUM,0,ABBR,False,0.912894,0.0,0.0,0.0,0.0,0.0
+496,What is the money they use in Zambia ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.436637
+497,How many feet in a mile ?,5,NUM,5,NUM,True,0.0,0.0,0.0,0.0,0.0,0.827271
+498,What is the birthstone of October ?,2,ENTY,5,NUM,False,0.0,0.0,0.0,0.0,0.0,0.412266
+499,What is e-coli ?,1,DESC,2,ENTY,False,0.0,0.0,0.314737,0.0,0.0,0.0

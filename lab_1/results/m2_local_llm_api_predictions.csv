@@ -1,0 +1,1345 @@
+sample_id,text,y_true_id,y_true,y_pred_id,y_pred,is_correct,raw_output,parse_failed,latency_ms
+0,How far is it from Denver to Aspen ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3240.7171
+1,"What county is Modesto , California in ?",4,LOC,4,LOC,True,"{
+""label"": ""LOC""
+}",False,7107.5925
+2,Who was Galileo ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2633.6509
+3,What is an atom ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,23219.5787
+4,When did Hawaii become a state ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4185.6816
+5,How tall is the Sears Building ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3361.8326
+6,George Bush purchased a small interest in which baseball team ?,3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,4105.7507
+7,What is Australia 's national flower ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,20871.5742
+8,Why does the moon turn orange ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3359.1201
+9,What is autism ?,1,DESC,-1,INVALID,False,,True,38976.1614
+10,What city had a world fair in 1900 ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3509.3899
+11,What person 's head is on a dime ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,4059.6908
+12,What is the average weight of a Yellow Labrador ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,12779.3379
+13,Who was the first man to fly across the Pacific Ocean ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3047.2974
+14,When did Idaho become a state ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3479.592
+15,What is the life expectancy for crickets ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4870.7939
+16,What metal has the highest melting point ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4311.0353
+17,Who developed the vaccination against polio ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3014.4085
+18,What is epilepsy ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,24078.5327
+19,What year did the Titanic sink ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3393.8102
+20,Who was the first American to walk in space ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2860.6427
+21,What is a biosphere ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,12049.8836
+22,What river in the US is known as the Big Muddy ?,4,LOC,-1,INVALID,False,,True,39013.1028
+23,What is bipolar disorder ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,14455.1016
+24,What is cholesterol ?,1,DESC,-1,INVALID,False,,True,39066.8153
+25,Who developed the Macintosh computer ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,4779.9202
+26,What is caffeine ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,20279.7969
+27,What imaginary line is halfway between the North and South Poles ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,22874.3071
+28,Where is John Wayne airport ?,4,LOC,4,LOC,True,"{
+""label"": ""LOC""
+}",False,4879.1209
+29,What hemisphere is the Philippines in ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,10673.4937
+30,What is the average speed of the horses at the Kentucky Derby ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2796.8365
+31,Where are the Rocky Mountains ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2885.6602
+32,What are invertebrates ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,12948.085
+33,What is the temperature at the center of the earth ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4097.9423
+34,When did John F. Kennedy get elected as President ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3649.1613
+35,How old was Elvis Presley when he died ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4686.9178
+36,Where is the Orinoco River ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,5774.8176
+37,How far is the service line from the net in tennis ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2865.3301
+38,How much fiber should you have per day ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4336.2516
+39,How many Great Lakes are there ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2542.632
+40,Material called linen is made from what plant ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3623.0358
+41,What is Teflon ?,1,DESC,-1,INVALID,False,,True,39239.5988
+42,What is amitriptyline ?,1,DESC,-1,INVALID,False,,True,39021.5832
+43,What is a shaman ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,9122.9766
+44,What is the proper name for a female walrus ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4707.2689
+45,What is a group of turkeys called ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,16487.8017
+46,How long did Rip Van Winkle sleep ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4483.5499
+47,What are triglycerides ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,16288.242
+48,How many liters in a gallon ?,5,NUM,5,NUM,True,"{
+""label"": ""NUM""
+}",False,3041.1492
+49,What is the name of the chocolate company in San Francisco ?,3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,15801.8721
+50,What are amphibians ?,1,DESC,-1,INVALID,False,,True,39083.1104
+51,Who discovered x-rays ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2747.2311
+52,Which comedian 's signature line is `` Can we talk '' ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,6386.6891
+53,What is fibromyalgia ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,11921.7799
+54,What is done with worn or outdated flags ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4436.5663
+55,What does cc in engines mean ?,1,DESC,-1,INVALID,False,,True,39009.534
+56,When did Elvis Presley die ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,6516.1849
+57,What is the capital of Yugoslavia ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3468.5773
+58,Where is Milan ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2603.8178
+59,What is the speed hummingbirds fly ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3638.0927
+60,What is the oldest city in the United States ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3701.9501
+61,What was W.C. Fields ' real name ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3782.1322
+62,"What river flows between Fargo , North Dakota and Moorhead , Minnesota ?",4,LOC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,19481.0176
+63,What do bats eat ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,15520.5308
+64,What state did the Battle of Bighorn take place in ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2802.6549
+65,Who was Abraham Lincoln ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2707.9845
+66,What do you call a newborn kangaroo ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,16976.5106
+67,What are spider veins ?,1,DESC,-1,INVALID,False,,True,39004.0364
+68,What day and month did John Lennon die ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,6661.4313
+69,What strait separates North America from Asia ?,4,LOC,4,LOC,True,"{
+""label"": ""LOC""
+}",False,17086.22
+70,What is the population of Seattle ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4084.7178
+71,How much was a ticket for the Titanic ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2618.1984
+72,What is the largest city in the world ?,4,LOC,4,LOC,True,"{
+""label"": ""LOC""
+}",False,11410.8105
+73,What American composer wrote the music for `` West Side Story '' ?,3,HUM,3,HUM,True,"{
+    ""label"": ""HUM""
+}",False,2533.2697
+74,Where is the Mall of the America ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4247.227
+75,What is the pH scale ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,6170.5117
+76,What type of currency is used in Australia ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,7560.765
+77,"How tall is the Gateway Arch in St. Louis , MO ?",5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,10371.7197
+78,How much does the human adult female brain weigh ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4039.9389
+79,Who was the first governor of Alaska ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3136.4976
+80,What is a prism ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,11040.7112
+81,When was the first liver transplant ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4187.5126
+82,Who was elected president of South Africa in 1994 ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3264.2075
+83,What is the population of China ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4070.7009
+84,When was Rosa Parks born ?,5,NUM,-1,INVALID,False,,True,38977.9366
+85,Why is a ladybug helpful ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4227.7044
+86,What is amoxicillin ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,22892.2277
+87,Who was the first female United States Representative ?,3,HUM,3,HUM,True,"{
+    ""label"": ""HUM""
+}",False,2517.8884
+88,What are xerophytes ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,13591.3201
+89,What country did Ponce de Leon come from ?,4,LOC,3,HUM,False,"{
+  ""label"": ""HUM""
+}",False,23439.0458
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,2,ENTY,-1,INVALID,False,,True,38926.7871
+91,What is desktop publishing ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,5037.7442
+92,What is the temperature of the sun 's surface ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4235.7957
+93,What year did Canada join the United Nations ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3449.1563
+94,What is the oldest university in the US ?,3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,4039.5657
+95,Where is Prince Edward Island ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3668.848
+96,"Mercury , what year was it discovered ?",5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3932.2816
+97,What is cryogenics ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,6657.8979
+98,What are coral reefs ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,21226.9732
+99,What is the longest major league baseball-winning streak ?,2,ENTY,5,NUM,False,"{
+  ""label"": ""NUM""
+}",False,3960.8283
+100,What is neurology ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4802.4236
+101,Who invented the calculator ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3251.2583
+102,How do you measure earthquakes ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,2551.5877
+103,Who is Duke Ellington ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2728.8766
+104,"What county is Phoenix , AZ in ?",4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3454.6856
+105,What is a micron ?,1,DESC,-1,INVALID,False,,True,38979.5572
+106,"The sun 's core , what is the temperature ?",5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5809.1772
+107,What is the Ohio state bird ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,6584.3131
+108,When were William Shakespeare 's twins born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3309.8235
+109,What is the highest dam in the U.S. ?,4,LOC,-1,INVALID,False,,True,38957.3761
+110,What color is a poison arrow frog ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4767.0702
+111,What is acupuncture ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,9260.7508
+112,What is the length of the coastline of the state of Alaska ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4569.9389
+113,What is the name of Neil Armstrong 's wife ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3657.0261
+114,What is Hawaii 's state flower ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,12899.4581
+115,Who won Ms. American in 1989 ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3554.4958
+116,When did the Hindenberg crash ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4799.1229
+117,What mineral helps prevent osteoporosis ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,14156.9769
+118,What was the last year that the Chicago Cubs won the World Series ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5323.9966
+119,Where is Perth ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3773.905
+120,What year did WWII begin ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3606.6528
+121,What is the diameter of a golf ball ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4499.3637
+122,What is an eclipse ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,22461.3395
+123,Who discovered America ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2787.2565
+124,What is the earth 's diameter ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3989.4476
+125,Which president was unmarried ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3805.751
+126,How wide is the Milky Way galaxy ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3621.6252
+127,During which season do most thunderstorms occur ?,5,NUM,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,30175.8755
+128,What is Wimbledon ?,1,DESC,-1,INVALID,False,,True,39036.6525
+129,What is the gestation period for a cat ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4775.0843
+130,How far is a nautical mile ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4345.2974
+131,Who was the abolitionist who led the raid on Harper 's Ferry in 1859 ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2983.8456
+132,What does target heart rate mean ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,2453.098
+133,What was the first satellite to go into space ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,8811.0418
+134,What is foreclosure ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,14462.0718
+135,What is the major fault line near Kentucky ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,22401.3884
+136,Where is the Holland Tunnel ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3735.7428
+137,Who wrote the hymn `` Amazing Grace '' ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3214.7815
+138,What position did Willie Davis play in baseball ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,14538.3611
+139,What are platelets ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,21708.0017
+140,What is severance pay ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4794.7338
+141,What is the name of Roy Roger 's dog ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4214.2441
+142,Where are the National Archives ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3033.1483
+143,What is a baby turkey called ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,9428.8983
+144,What is poliomyelitis ?,1,DESC,-1,INVALID,False,,True,39011.0711
+145,What is the longest bone in the human body ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4230.1928
+146,Who is a German philosopher ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2585.4785
+147,What were Christopher Columbus ' three ships ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,5374.8398
+148,What does Phi Beta Kappa mean ?,1,DESC,-1,INVALID,False,,True,38961.1438
+149,What is nicotine ?,1,DESC,-1,INVALID,False,,True,38994.6115
+150,What is another name for vitamin B1 ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,19127.0941
+151,Who discovered radium ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2817.6668
+152,What are sunspots ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18390.5545
+153,When was Algeria colonized ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3554.6683
+154,What baseball team was the first to make numbers part of their uniform ?,3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,12567.6195
+155,What continent is Egypt on ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3417.1742
+156,What is the capital of Mongolia ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3259.6473
+157,What is nanotechnology ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4504.1204
+158,In the late 1700 's British convicts were used to populate which colony ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4228.0143
+159,What state is the geographic center of the lower 48 states ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4411.4656
+160,What is an obtuse angle ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,9591.5093
+161,What are polymers ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,14874.1003
+162,When is hurricane season in the Caribbean ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,11975.2887
+163,Where is the volcano Mauna Loa ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4464.3042
+164,What is another astronomic term for the Northern Lights ?,2,ENTY,-1,INVALID,False,,True,39024.9084
+165,What peninsula is Spain part of ?,4,LOC,4,LOC,True,"{
+""label"": ""LOC""
+}",False,5517.0454
+166,When was Lyndon B. Johnson born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,16863.2133
+167,What is acetaminophen ?,1,DESC,-1,INVALID,False,,True,39081.2699
+168,What state has the least amount of rain per year ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,5602.9899
+169,Who founded American Red Cross ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,4142.5076
+170,What year did the Milwaukee Braves become the Atlanta Braves ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3713.8102
+171,How fast is alcohol absorbed ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5848.0094
+172,When is the summer solstice ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4142.2237
+173,What is supernova ?,1,DESC,-1,INVALID,False,,True,39099.903
+174,Where is the Shawnee National Forest ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2811.3282
+175,What U.S. state 's motto is `` Live free or Die '' ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,10714.7617
+176,Where is the Lourve ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3523.6224
+177,When was the first stamp issued ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3091.9073
+178,What primary colors do you mix to make orange ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,5189.7616
+179,How far is Pluto from the sun ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3014.0128
+180,What body of water are the Canary Islands in ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,9050.0704
+181,What is neuropathy ?,1,DESC,-1,INVALID,False,,True,39067.1381
+182,Where is the Euphrates River ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,6345.5095
+183,What is cryptography ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,9719.8489
+184,What is natural gas composed of ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,18462.0924
+185,Who is the Prime Minister of Canada ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2962.8108
+186,What French ruler was defeated at the battle of Waterloo ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3617.2271
+187,What is leukemia ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,15005.9877
+188,Where did Howard Hughes die ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2624.9856
+189,What is the birthstone for June ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,14829.9167
+190,What is the sales tax in Minnesota ?,2,ENTY,5,NUM,False,"{
+  ""label"": ""NUM""
+}",False,4155.506
+191,What is the distance in miles from the earth to the sun ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2848.2054
+192,What is the average life span for a chicken ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3507.355
+193,When was the first Wal-Mart store opened ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3606.2026
+194,What is relative humidity ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4456.7536
+195,What city has the zip code of 35824 ?,4,LOC,4,LOC,True,"{
+    ""label"": ""LOC""
+}",False,2910.0151
+196,What currency is used in Algeria ?,2,ENTY,-1,INVALID,False,,True,38963.1096
+197,Who invented the hula hoop ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2730.8633
+198,What was the most popular toy in 1957 ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3781.7856
+199,What is pastrami made of ?,2,ENTY,-1,INVALID,False,,True,38976.0491
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,12550.7113
+201,What city 's newspaper is called `` The Enquirer '' ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3584.3038
+202,Who invented the slinky ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2516.7386
+203,What are the animals that don 't have backbones called ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,22012.4166
+204,What is the melting point of copper ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3843.0375
+205,Where is the volcano Olympus Mons located ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3183.2545
+206,Who was the 23rd president of the United States ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3336.9637
+207,What is the average body temperature ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,9630.5172
+208,What does a defibrillator do ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,12424.6735
+209,What is the effect of acid rain ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3861.0307
+210,What year did the United States abolish the draft ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3309.19
+211,How fast is the speed of light ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4026.9516
+212,What province is Montreal in ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4392.5697
+213,What New York City structure is also known as the Twin Towers ?,4,LOC,-1,INVALID,False,,True,38950.8572
+214,What is fungus ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,17541.56
+215,What is the most frequently spoken language in the Netherlands ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,10402.4689
+216,What is sodium chloride ?,1,DESC,-1,INVALID,False,,True,38964.4552
+217,What are the spots on dominoes called ?,2,ENTY,-1,INVALID,False,,True,39012.5862
+218,How many pounds in a ton ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3924.4645
+219,What is influenza ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18420.5377
+220,What is ozone depletion ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,13464.8458
+221,What year was the Mona Lisa painted ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3636.389
+222,What does `` Sitting Shiva '' mean ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,6438.9749
+223,"What is the electrical output in Madrid , Spain ?",2,ENTY,5,NUM,False,"{
+  ""label"": ""NUM""
+}",False,11703.8312
+224,Which mountain range in North America stretches from Maine to Georgia ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,14483.8432
+225,What is plastic made of ?,2,ENTY,-1,INVALID,False,,True,38978.7347
+226,What is the population of Nigeria ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3847.2166
+227,What does your spleen do ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,6319.7942
+228,Where is the Grand Canyon ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4186.8801
+229,Who invented the telephone ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2639.1202
+230,What year did the U.S. buy Alaska ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4686.1885
+231,What is the name of the leader of Ireland ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2542.3484
+232,What is phenylalanine ?,1,DESC,-1,INVALID,False,,True,38954.486
+233,How many gallons of water are there in a cubic foot ?,5,NUM,5,NUM,True,"{
+""label"": ""NUM""
+}",False,2700.6958
+234,What are the two houses of the Legislative branch ?,2,ENTY,-1,INVALID,False,,True,38970.7076
+235,What is sonar ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18404.6408
+236,"In Poland , where do most people live ?",4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2876.7142
+237,What is phosphorus ?,1,DESC,-1,INVALID,False,,True,39002.4147
+238,What is the location of the Sea of Tranquility ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4299.6582
+239,How fast is sound ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3397.5414
+240,What French province is cognac produced in ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2631.0785
+241,What is Valentine 's Day ?,1,DESC,-1,INVALID,False,,True,38966.2609
+242,What causes gray hair ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3076.1154
+243,What is hypertension ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,20441.2097
+244,What is bandwidth ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4159.5949
+245,What is the longest suspension bridge in the U.S. ?,4,LOC,2,ENTY,False,"{
+""label"": ""ENTY""
+}",False,4811.5779
+246,What is a parasite ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18194.149
+247,What is home equity ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,5784.7558
+248,What do meteorologists do ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,5344.6129
+249,What is the criterion for being legally blind ?,2,ENTY,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,18089.0186
+250,Who is the tallest man in the world ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2558.7131
+251,What are the twin cities ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,20868.7469
+252,What did Edward Binney and Howard Smith invent in 1903 ?,2,ENTY,-1,INVALID,False,,True,38932.3227
+253,What is the statue of liberty made of ?,2,ENTY,-1,INVALID,False,,True,39022.79
+254,What is pilates ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,19921.212
+255,What planet is known as the `` red '' planet ?,4,LOC,-1,INVALID,False,,True,38961.6572
+256,What is the depth of the Nile river ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2993.6611
+257,What is the colorful Korean traditional dress called ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,9234.5579
+258,What is Mardi Gras ?,1,DESC,-1,INVALID,False,,True,39009.1916
+259,Mexican pesos are worth what in U.S. dollars ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3327.6173
+260,Who was the first African American to play for the Brooklyn Dodgers ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2684.9289
+261,Who was the first Prime Minister of Canada ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2214.5283
+262,How many Admirals are there in the U.S. Navy ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3537.5109
+263,What instrument did Glenn Miller play ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,21864.1646
+264,How old was Joan of Arc when she died ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4368.7713
+265,What does the word fortnight mean ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,6351.5082
+266,What is dianetics ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,7106.343
+267,What is the capital of Ethiopia ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3044.0975
+268,For how long is an elephant pregnant ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4264.047
+269,How did Janice Joplin die ?,1,DESC,-1,INVALID,False,,True,39524.3422
+270,What is the primary language in Iceland ?,2,ENTY,-1,INVALID,False,,True,38961.2966
+271,What is the difference between AM radio stations and FM radio stations ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4614.1143
+272,What is osteoporosis ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3963.5742
+273,Who was the first woman governor in the U.S. ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2562.8259
+274,What is peyote ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,23341.488
+275,What is the esophagus used for ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,12453.0671
+276,What is viscosity ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3902.2072
+277,What year did Oklahoma become a state ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2880.0635
+278,What is the abbreviation for Texas ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,3059.1216
+279,What is a mirror made out of ?,2,ENTY,-1,INVALID,False,,True,39042.2513
+280,Where on the body is a mortarboard worn ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,18919.335
+281,What was J.F.K. 's wife 's name ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3269.9818
+282,What does I.V. stand for ?,0,ABBR,0,ABBR,True,"{
+""label"": ""ABBR""
+}",False,3105.4476
+283,What is the chunnel ?,1,DESC,-1,INVALID,False,,True,39005.8082
+284,Where is Hitler buried ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4031.7728
+285,What are antacids ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,12682.0502
+286,What is pulmonary fibrosis ?,1,DESC,-1,INVALID,False,,True,38949.3036
+287,What are Quaaludes ?,1,DESC,-1,INVALID,False,,True,38950.7478
+288,What is naproxen ?,1,DESC,-1,INVALID,False,,True,38949.8525
+289,What is strep throat ?,1,DESC,-1,INVALID,False,,True,38991.4176
+290,What is the largest city in the U.S. ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4561.306
+291,What is foot and mouth disease ?,2,ENTY,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,16112.282
+292,What is the life expectancy of a dollar bill ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,9390.54
+293,What do you call a professional map drawer ?,2,ENTY,-1,INVALID,False,,True,38959.5695
+294,What are Aborigines ?,1,DESC,3,HUM,False,"{
+  ""label"": ""HUM""
+}",False,19211.3263
+295,What is hybridization ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4412.7873
+296,What color is indigo ?,2,ENTY,-1,INVALID,False,,True,38976.3993
+297,How old do you have to be in order to rent a car in Italy ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3044.9774
+298,What does a barometer measure ?,2,ENTY,-1,INVALID,False,,True,38965.7508
+299,What color is a giraffe 's tongue ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,7764.9731
+300,What does USPS stand for ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,3590.2395
+301,What year did the NFL go on strike ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2949.6065
+302,What is solar wind ?,1,DESC,-1,INVALID,False,,True,38962.8607
+303,What date did Neil Armstrong land on the moon ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3634.657
+304,When was Hiroshima bombed ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3041.7724
+305,Where is the Savannah River ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2950.9519
+306,Who was the first woman killed in the Vietnam War ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2570.1701
+307,What planet has the strongest magnetic field of all the planets ?,4,LOC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,21550.0667
+308,Who is the governor of Alaska ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3033.1869
+309,What year did Mussolini seize power in Italy ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3040.8388
+310,What is the capital of Persia ?,4,LOC,-1,INVALID,False,,True,38954.9664
+311,Where is the Eiffel Tower ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3060.7978
+312,How many hearts does an octopus have ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3355.3652
+313,What is pneumonia ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,15079.906
+314,What is the deepest lake in the US ?,4,LOC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,20183.5025
+315,What is a fuel cell ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,15683.6025
+316,Who was the first U.S. president to appear on TV ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3173.7476
+317,Where is the Little League Museum ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3770.5405
+318,What are the two types of twins ?,2,ENTY,-1,INVALID,False,,True,38935.5238
+319,What is the brightest star ?,4,LOC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,3505.8428
+320,What is diabetes ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,16543.3612
+321,When was President Kennedy shot ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3623.5345
+322,What is TMJ ?,0,ABBR,0,ABBR,True,"{
+""label"": ""ABBR""
+}",False,4346.0463
+323,What color is yak milk ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,22346.2195
+324,What date was Dwight D. Eisenhower born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5297.6523
+325,What does the technical term ISDN mean ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,3493.6653
+326,Why is the sun yellow ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3603.4828
+327,What is the conversion rate between dollars and pounds ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3674.9725
+328,When was Abraham Lincoln born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4606.4184
+329,What is the Milky Way ?,1,DESC,-1,INVALID,False,,True,38988.9925
+330,What is mold ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18377.3773
+331,What year was Mozart born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4223.1165
+332,What is a group of frogs called ?,2,ENTY,-1,INVALID,False,,True,38954.1725
+333,What is the name of William Penn 's ship ?,2,ENTY,-1,INVALID,False,,True,38944.3816
+334,What is the melting point of gold ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,10959.8951
+335,What is the street address of the White House ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3888.2198
+336,What is semolina ?,1,DESC,-1,INVALID,False,,True,39530.673
+337,What fruit is Melba sauce made from ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,6715.2839
+338,What is Ursa Major ?,1,DESC,-1,INVALID,False,,True,38972.7706
+339,What is the percentage of water content in the human body ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3302.6402
+340,How much does water weigh ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4482.201
+341,What was President Lyndon Johnson 's reform program called ?,2,ENTY,-1,INVALID,False,,True,38932.3431
+342,"What is the murder rate in Windsor , Ontario ?",5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4193.1388
+343,Who is the only president to serve 2 non-consecutive terms ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3118.5271
+344,What is the population of Australia ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,9041.1562
+345,Who painted the ceiling of the Sistine Chapel ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2694.4132
+346,Name a stimulant .,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,8909.6119
+347,What is the effect of volcanoes on the climate ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4086.2669
+348,What year did the Andy Griffith show begin ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4383.1357
+349,What is acid rain ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,13902.4697
+350,What is the date of Mexico 's independence ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5671.9213
+351,What is the location of Lake Champlain ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4413.5513
+352,What is the Illinois state flower ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,12983.7792
+353,What is Maryland 's state bird ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3968.2808
+354,What is quicksilver ?,1,DESC,-1,INVALID,False,,True,38969.4174
+355,Who wrote `` The Divine Comedy '' ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2566.5641
+356,What is the speed of light ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,6712.3351
+357,What is the width of a football field ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3164.3766
+358,Why in tennis are zero points called love ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4676.777
+359,What kind of dog was Toto in the Wizard of Oz ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,15423.8113
+360,What is a thyroid ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,25295.4274
+361,What does ciao mean ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,7025.2621
+362,What is the only artery that carries blue blood from the heart to the lungs ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,11601.9735
+363,How often does Old Faithful erupt at Yellowstone National Park ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,7228.5115
+364,What is acetic acid ?,1,DESC,-1,INVALID,False,,True,38956.1845
+365,"What is the elevation of St. Louis , MO ?",5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,8616.7897
+366,What color does litmus paper turn when it comes into contact with a strong acid ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,8729.1312
+367,What are the colors of the German flag ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,36479.6076
+368,What is the Moulin Rouge ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,24549.2719
+369,What soviet seaport is on the Black Sea ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,5353.3524
+370,What is the atomic weight of silver ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,5446.521
+371,What currency do they use in Brazil ?,2,ENTY,-1,INVALID,False,,True,38954.3946
+372,What are pathogens ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,11296.6114
+373,What is mad cow disease ?,1,DESC,-1,INVALID,False,,True,38966.7022
+374,Name a food high in zinc .,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3825.4325
+375,When did North Carolina enter the union ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2935.0408
+376,Where do apple snails live ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4039.765
+377,What are ethics ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3934.8382
+378,What does CPR stand for ?,0,ABBR,0,ABBR,True,"{
+""label"": ""ABBR""
+}",False,2861.6669
+379,What is an annuity ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18904.7294
+380,Who killed John F. Kennedy ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3603.5103
+381,Who was the first vice president of the U.S. ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2428.4164
+382,What birthstone is turquoise ?,2,ENTY,-1,INVALID,False,,True,38964.6688
+383,Who was the first US President to ride in an automobile to his inauguration ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2968.7412
+384,How old was the youngest president of the United States ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3683.8443
+385,When was Ulysses S. Grant born ?,5,NUM,-1,INVALID,False,,True,38940.1891
+386,What is Muscular Dystrophy ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,20975.7829
+387,Who lived in the Neuschwanstein castle ?,3,HUM,3,HUM,True,"{
+    ""label"": ""HUM""
+}",False,2938.6343
+388,What is propylene glycol ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,27796.3851
+389,What is a panic disorder ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4877.9589
+390,Who invented the instant Polaroid camera ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3625.0528
+391,What is a carcinogen ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,7281.3974
+392,What is a baby lion called ?,2,ENTY,-1,INVALID,False,,True,38974.3854
+393,What is the world 's population ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3566.7493
+394,What is nepotism ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4402.4252
+395,What is die-casting ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3796.7165
+396,What is myopia ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,11257.2457
+397,What is the sales tax rate in New York ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3601.9157
+398,Developing nations comprise what percentage of the world 's population ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2583.4816
+399,What is the fourth highest mountain in the world ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,13262.1213
+400,What is Shakespeare 's nickname ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,10200.8057
+401,What is the heaviest naturally occurring element ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3673.6131
+402,When is Father 's Day ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3604.2487
+403,What does the acronym NASA stand for ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,2837.1175
+404,How long is the Columbia River in miles ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3794.8731
+405,What city 's newspaper is called `` The Star '' ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3724.9561
+406,What is carbon dioxide ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,17244.1976
+407,Where is the Mason/Dixon line ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3591.0894
+408,When was the Boston tea party ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4282.7881
+409,What is metabolism ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,3734.1264
+410,Which U.S.A. president appeared on `` Laugh-In '' ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3707.7706
+411,What are cigarettes made of ?,2,ENTY,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,15782.5403
+412,What is the capital of Zimbabwe ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2902.371
+413,What does NASA stand for ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,3233.0034
+414,What is the state flower of Michigan ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,11867.3513
+415,What are semiconductors ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,11647.6237
+416,What is nuclear power ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,11767.0315
+417,What is a tsunami ?,1,DESC,-1,INVALID,False,,True,38979.7214
+418,Who is the congressman from state of Texas on the armed forces committee ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3084.3805
+419,Who was president in 1913 ?,3,HUM,3,HUM,True,"{
+    ""label"": ""HUM""
+}",False,2670.4855
+420,When was the first kidney transplant ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4059.9744
+421,What are Canada 's two territories ?,4,LOC,-1,INVALID,False,,True,38987.9754
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4361.8225
+423,What is genocide ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,10880.3285
+424,What continent is Argentina on ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4637.9722
+425,What monastery was raided by Vikings in the late eighth century ?,2,ENTY,-1,INVALID,False,,True,38962.7432
+426,What is an earthquake ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,4938.622
+427,Where is the tallest roller coaster located ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4081.7199
+428,What are enzymes ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,14204.8198
+429,Who discovered oxygen ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2580.3082
+430,What is bangers and mash ?,1,DESC,-1,INVALID,False,,True,38964.8833
+431,What is the name given to the Tiger at Louisiana State University ?,2,ENTY,-1,INVALID,False,,True,38958.1619
+432,Where are the British crown jewels kept ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2973.7606
+433,Who was the first person to reach the North Pole ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2647.9899
+434,What is an ulcer ?,1,DESC,-1,INVALID,False,,True,38991.8363
+435,What is vertigo ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,12379.0524
+436,What is the spirometer test ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,14412.5297
+437,When is the official first day of summer ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,7412.161
+438,What does the abbreviation SOS mean ?,0,ABBR,0,ABBR,True,"{
+  ""label"": ""ABBR""
+}",False,3144.157
+439,What is the smallest bird in Britain ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,6619.0174
+440,Who invented Trivial Pursuit ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,3387.596
+441,What gasses are in the troposphere ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,13788.0554
+442,Which country has the most water pollution ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,5090.2976
+443,What is the scientific name for elephant ?,2,ENTY,-1,INVALID,False,,True,39116.0107
+444,Who is the actress known for her role in the movie `` Gypsy '' ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2535.7491
+445,What breed of hunting dog did the Beverly Hillbillies own ?,2,ENTY,-1,INVALID,False,,True,38937.6046
+446,What is the rainiest place on Earth ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4743.3989
+447,Who was the first African American to win the Nobel Prize in literature ?,3,HUM,3,HUM,True,"{
+    ""label"": ""HUM""
+}",False,2750.9507
+448,When is St. Patrick 's Day ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3053.2195
+449,What was FDR 's dog 's name ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,3270.0055
+450,What colors need to be mixed to get the color pink ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,15275.3935
+451,What is the most popular sport in Japan ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4156.475
+452,What is the active ingredient in baking soda ?,2,ENTY,-1,INVALID,False,,True,38969.8736
+453,When was Thomas Jefferson born ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,11369.8343
+454,How cold should a refrigerator be ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4691.3881
+455,When was the telephone invented ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,2824.4133
+456,What is the most common eye color ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,4877.7558
+457,Where was the first golf course in the United States ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,3059.4748
+458,What is schizophrenia ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18097.431
+459,What is angiotensin ?,1,DESC,-1,INVALID,False,,True,39012.7872
+460,What did Jesse Jackson organize ?,3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,17474.2157
+461,What is New York 's state bird ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,11799.6507
+462,What is the National Park in Utah ?,4,LOC,-1,INVALID,False,,True,39016.8746
+463,What is Susan B. Anthony 's birthday ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,11431.211
+464,In which state would you find the Catskill Mountains ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,4144.7154
+465,What do you call a word that is spelled the same backwards and forwards ?,2,ENTY,1,DESC,False,"{
+""label"": ""DESC""
+}",False,9620.2081
+466,What are pediatricians ?,1,DESC,-1,INVALID,False,,True,39014.6548
+467,"What chain store is headquartered in Bentonville , Arkansas ?",3,HUM,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,3964.6142
+468,What are solar cells ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,14886.1074
+469,What is compounded interest ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,5273.227
+470,What are capers ?,1,DESC,2,ENTY,False,"{
+  ""label"": ""ENTY""
+}",False,26795.1125
+471,What is an antigen ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,18899.4539
+472,What currency does Luxembourg use ?,2,ENTY,-1,INVALID,False,,True,38997.1588
+473,What is the population of Venezuela ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3191.3017
+474,What type of polymer is used for bulletproof vests ?,2,ENTY,-1,INVALID,False,,True,38964.9975
+475,What currency does Argentina use ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,8315.8402
+476,What is a thermometer ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,20652.6061
+477,What Canadian city has the largest population ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,10308.3005
+478,What color are crickets ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,12201.3249
+479,Which country gave New York the Statue of Liberty ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,11382.4502
+480,What was the name of the first U.S. satellite sent into space ?,2,ENTY,-1,INVALID,False,,True,38958.8504
+481,What precious stone is a form of pure carbon ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,15453.3681
+482,What kind of gas is in a fluorescent bulb ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,18105.8345
+483,What is rheumatoid arthritis ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,21313.5492
+484,"What river runs through Rowe , Italy ?",4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,22865.6805
+485,What is cerebral palsy ?,1,DESC,1,DESC,True,"{
+  ""label"": ""DESC""
+}",False,17104.3247
+486,What city is also known as `` The Gateway to the West '' ?,4,LOC,4,LOC,True,"{
+  ""label"": ""LOC""
+}",False,2334.443
+487,How far away is the moon ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3028.466
+488,What is the source of natural gas ?,2,ENTY,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,23114.9998
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,2,ENTY,2,ENTY,True,"{
+""label"": ""ENTY""
+}",False,6732.9741
+490,What is pectin ?,1,DESC,-1,INVALID,False,,True,39013.9557
+491,What is bio-diversity ?,1,DESC,1,DESC,True,"{
+""label"": ""DESC""
+}",False,4927.5673
+492,What 's the easiest way to remove wallpaper ?,2,ENTY,1,DESC,False,"{
+  ""label"": ""DESC""
+}",False,4050.1939
+493,What year did the Titanic start on its journey ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3394.0772
+494,How much of an apple is water ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,4049.4143
+495,Who was the 22nd President of the US ?,3,HUM,3,HUM,True,"{
+  ""label"": ""HUM""
+}",False,2775.1809
+496,What is the money they use in Zambia ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,7431.6513
+497,How many feet in a mile ?,5,NUM,5,NUM,True,"{
+  ""label"": ""NUM""
+}",False,3272.5339
+498,What is the birthstone of October ?,2,ENTY,2,ENTY,True,"{
+  ""label"": ""ENTY""
+}",False,13505.3497
+499,What is e-coli ?,1,DESC,-1,INVALID,False,,True,38949.0572

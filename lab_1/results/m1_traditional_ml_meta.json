@@ -1,0 +1,25 @@
+{
+  "method": "M1_Traditional_ML_Baseline",
+  "model": "TfidfFeatureUnion + LinearSVC",
+  "preprocessing": false,
+  "calibrated": false,
+  "cv_folds": null,
+  "used_val_for_training": false,
+  "n_train": 4907,
+  "n_val": 545,
+  "n_test": 500,
+  "accuracy": 0.898,
+  "macro_f1": 0.892972,
+  "train_time_s": 0.9503,
+  "inference_total_s": 0.0369,
+  "inference_latency_ms_per_sample": 0.0738,
+  "labels": [
+    "ABBR",
+    "DESC",
+    "ENTY",
+    "HUM",
+    "LOC",
+    "NUM"
+  ],
+  "predictions_file": "m1_traditional_ml_predictions.csv"
+}
